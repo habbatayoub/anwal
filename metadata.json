@@ -1,0 +1,6 @@
+{
+  "name": "Anwal de Rome",
+  "description": "Cuisine italienne et marocaine à Guelmim — pizzas, pâtes, gratins, tajines, pastilla, grillades et douceurs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

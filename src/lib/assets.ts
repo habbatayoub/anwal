@@ -1,0 +1,17 @@
+export const ASSETS = {
+  logoMark: '/assets/aistudio/anwal-logo-mark-gold_ed1f8c8f.png',
+  logoFooter: '/assets/aistudio/anwal-logo-on-dark_77354479.png',
+  heroDesktop: '/src/assets/images/hero_anwal_table_1796212088537.jpg',
+  heroMobile: '/src/assets/images/hero_anwal_table_1796212088537.jpg',
+  chefPortrait: '/src/assets/images/story_kitchen_chef_1796212089309.jpg',
+  dish1: '/src/assets/images/dish_pizza_margarita_1796212089265.jpg',
+  dish2: '/src/assets/images/dish_pasta_bolognaise_1796212089448.jpg',
+  dish3Poster: '/src/assets/images/dish_pastilla_poulet_1796212089279.jpg',
+  dish4: '/src/assets/images/dish_tajine_kefta_1796212089532.jpg',
+  overlayMenu: '/src/assets/images/dish_pizza_margarita_1796212089265.jpg',
+  overlayChef: '/src/assets/images/story_kitchen_chef_1796212089309.jpg',
+  overlayVisit: '/src/assets/images/hero_anwal_table_1796212088537.jpg',
+  tabMarocain: '/src/assets/images/dish_pastilla_poulet_1796212089279.jpg',
+  tabItalien: '/src/assets/images/dish_pizza_margarita_1796212089265.jpg',
+  tabGrill: '/src/assets/images/dish_tajine_kefta_1796212089532.jpg',
+} as const;
